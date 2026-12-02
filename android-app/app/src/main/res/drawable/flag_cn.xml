@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="20dp"
+    android:viewportWidth="28"
+    android:viewportHeight="20">
+    <path android:fillColor="#DE2910" android:pathData="M0,0h28v20h-28z" />
+    <polygon points="5,2 6,5 9,5 6.5,7 7.5,10 5,8 2.5,10 3.5,7 1,5 4,5" fill="#FFDE00" />
+    <circle cx="10" cy="2" r="0.8" fill="#FFDE00" />
+    <circle cx="12" cy="4" r="0.8" fill="#FFDE00" />
+    <circle cx="12" cy="7" r="0.8" fill="#FFDE00" />
+    <circle cx="10" cy="9" r="0.8" fill="#FFDE00" />
+</vector>

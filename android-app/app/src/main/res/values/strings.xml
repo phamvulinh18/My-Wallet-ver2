@@ -1,5 +1,17 @@
 <resources>
     <string name="app_name">My Wallet</string>
-    <string name="app_subtitle">Personal Finance Management Skeleton</string>
+    <string name="add_photo">Thêm ảnh</string>
+    <string name="label_your_name">TÊN CỦA BẠN</string>
+    <string name="hint_your_name">Nhập tên của bạn</string>
+    <string name="label_currency">TIỀN TỆ</string>
+    <string name="tag_auto">⚡ Tự động</string>
+    <string name="currency_vnd">Việt Nam Đồng</string>
+    <string name="currency_code_vnd">VND</string>
+    <string name="label_language">NGÔN NGỮ</string>
+    <string name="lang_vi">Tiếng Việt</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ja">日本語</string>
+    <string name="label_voice_language">NGÔN NGỮ NÓI</string>
+    <string name="voice_lang_desc">Dùng khi nhập bằng giọng nói</string>
+    <string name="btn_start">Bắt đầu</string>
 </resources>
-

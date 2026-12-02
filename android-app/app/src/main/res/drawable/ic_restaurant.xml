@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="20dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+  <!-- SF Symbol fork.knife -->
+  <path
+      android:fillColor="#4ADE80"
+      android:pathData="M11,9H9V2.5a0.5,0.5 0 0,0 -1,0V9H7V2.5a0.5,0.5 0 0,0 -1,0V9H5V2.5a0.5,0.5 0 0,0 -1,0V9a4,4 0 0,0 3.5,3.96V21.5a0.5,0.5 0 0,0 1,0V12.96A4,4 0 0,0 11,9zm5.5,-7a3.5,3.5 0 0,0 -3.5,3.5V11a2,2 0 0,0 2,2v8.5a0.5,0.5 0 0,0 1,0V2h0.5a0.5,0.5 0 0,0 0,-1z"/>
+</vector>

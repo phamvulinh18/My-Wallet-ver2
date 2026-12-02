@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="20dp"
+    android:viewportWidth="28"
+    android:viewportHeight="20">
+    <!-- Red background -->
+    <path
+        android:fillColor="#DA251D"
+        android:pathData="M0,0h28v20h-28z" />
+    <!-- Yellow star -->
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="M14,4.2l1.6,4.9h5.2l-4.2,3 1.6,4.9 -4.2,-3 -4.2,3 1.6,-4.9 -4.2,-3h5.2z" />
+</vector>

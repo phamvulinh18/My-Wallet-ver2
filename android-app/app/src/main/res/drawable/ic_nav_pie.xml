@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+  <!-- SF Symbol chart.pie.fill -->
+  <path
+      android:fillColor="#9CA3AF"
+      android:pathData="M11,2.05C6.05,2.54 2.19,6.58 2.01,11.58A10,10 0 0,0 12,22c5.05,0 9.22,-3.75 9.87,-8.66A1,1 0 0,0 20.88,12H12a1,1 0 0,1 -1,-1V2.12A1,1 0 0,0 11,2.05zM14,2.08V10h7.92c-0.45,-4.24 -3.68,-7.47 -7.92,-7.92z"/>
+</vector>

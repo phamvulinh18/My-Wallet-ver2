@@ -21,6 +21,9 @@ backend/target/
 uploads/
 
 # Android & Gradle (Android App)
+.gradle/
+build/
+local.properties
 android-app/.gradle/
 android-app/build/
 android-app/app/build/

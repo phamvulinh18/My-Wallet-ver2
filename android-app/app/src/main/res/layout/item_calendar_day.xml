@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingTop="8dp"
+    android:paddingBottom="10dp">
+
+    <!-- Circle with plus or transaction thumbnail -->
+    <FrameLayout
+        android:id="@+id/layout_day_circle"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:background="@drawable/bg_calendar_day_circle">
+
+        <!-- Normal plus icon -->
+        <ImageView
+            android:id="@+id/iv_day_plus"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_gravity="center"
+            android:alpha="0.8"
+            android:src="@drawable/ic_plus_white"
+            app:tint="#8ABDF4" />
+
+        <!-- Transaction badge layout (như ngày 23 trong ảnh mẫu) -->
+        <FrameLayout
+            android:id="@+id/layout_trans_badge"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone">
+
+            <!-- Back glow circle -->
+            <View
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_circle_red" />
+
+            <!-- Transaction icon (shopping bag) -->
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_shopping_bag" />
+
+            <!-- Mini "+1" indicator badge -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|end"
+                android:background="@drawable/bg_circle_undo"
+                android:paddingStart="3dp"
+                android:paddingEnd="3dp"
+                android:text="+1"
+                android:textColor="#38BDF8"
+                android:textSize="8sp"
+                android:textStyle="bold" />
+        </FrameLayout>
+
+    </FrameLayout>
+
+    <!-- Day Number below -->
+    <TextView
+        android:id="@+id/tv_day_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="1"
+        android:textColor="@color/text_primary"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <!-- Active Dot below day -->
+    <View
+        android:id="@+id/view_active_dot"
+        android:layout_width="4dp"
+        android:layout_height="4dp"
+        android:layout_marginTop="1.5dp"
+        android:background="#60A5FA"
+        android:visibility="invisible" />
+
+</LinearLayout>

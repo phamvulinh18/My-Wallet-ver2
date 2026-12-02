@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="20dp"
+    android:viewportWidth="28"
+    android:viewportHeight="20">
+    <!-- Blue background -->
+    <path
+        android:fillColor="#003399"
+        android:pathData="M0,0h28v20h-28z" />
+    <!-- Yellow circle of stars approximation -->
+    <path
+        android:fillColor="#FFCC00"
+        android:pathData="M14,3h1v1h-1z M14,16h1v1h-1z M7.5,10h1v1h-1z M20.5,10h1v1h-1z M9.5,5.5h1v1h-1z M18.5,5.5h1v1h-1z M9.5,14.5h1v1h-1z M18.5,14.5h1v1h-1z" />
+</vector>

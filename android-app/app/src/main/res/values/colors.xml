@@ -1,9 +1,40 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="primary">#1565C0</color>
-    <color name="primary_dark">#0D47A1</color>
-    <color name="accent">#2E7D32</color>
+    <!-- 4-5 Pastel Blue Theme requested by He -->
+    <color name="pastel_baby_blue">#D0EAFB</color>
+    <color name="pastel_powder_blue">#C4E0F6</color>
+    <color name="pastel_sky_blue">#A2D6FE</color>
+    <color name="pastel_ice_blue">#A5CDF1</color>
+    <color name="pastel_light_blue">#8ABDF4</color>
+
+    <!-- Fresh Airy Light Surfaces -->
+    <color name="bg_light">#F0F6FD</color>
+    <color name="bg_light_secondary">#E2EEFA</color>
+    <color name="card_light">#FFFFFF</color>
+    <color name="card_light_inner">#EBF4FC</color>
+    <color name="border_light">#D4E5F7</color>
+
+    <!-- Primary Action / Brand -->
+    <color name="primary">#60A5FA</color>
+    <color name="primary_light">#D0EAFB</color>
+    <color name="primary_dark">#3B82F6</color>
+    <color name="accent_green">#10B981</color>
+    <color name="accent_pink">#F43F5E</color>
+
+    <!-- Typography Light Mode -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_label">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+
+    <!-- Backward compatibility -->
+    <color name="bg_dark">#F0F6FD</color>
+    <color name="card_dark">#FFFFFF</color>
+    <color name="card_dark_inner">#EBF4FC</color>
+    <color name="input_bg">#FFFFFF</color>
+    <color name="border_selected">#60A5FA</color>
+    <color name="border_unselected">#D4E5F7</color>
+
     <color name="white">#FFFFFF</color>
     <color name="black">#000000</color>
+    <color name="splash_bg_match">#EDF0FA</color>
 </resources>
-

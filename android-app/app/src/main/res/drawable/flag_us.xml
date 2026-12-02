@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="20dp"
+    android:viewportWidth="28"
+    android:viewportHeight="20">
+    <!-- Stripes -->
+    <path android:fillColor="#B22234" android:pathData="M0,0h28v20h-28z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M0,1.54h28v1.54h-28z M0,4.62h28v1.54h-28z M0,7.69h28v1.54h-28z M0,10.77h28v1.54h-28z M0,13.85h28v1.54h-28z M0,16.92h28v1.54h-28z" />
+    <!-- Blue Canton -->
+    <path android:fillColor="#3C3B6E" android:pathData="M0,0h12v10.77h-12z" />
+    <!-- Stars mockup points -->
+    <path android:fillColor="#FFFFFF" android:pathData="M2,2h1.5v1.5h-1.5z M5,2h1.5v1.5h-1.5z M8,2h1.5v1.5h-1.5z M3.5,4.5h1.5v1.5h-1.5z M6.5,4.5h1.5v1.5h-1.5z M2,7h1.5v1.5h-1.5z M5,7h1.5v1.5h-1.5z M8,7h1.5v1.5h-1.5z" />
+</vector>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="20dp"
+    android:viewportWidth="28"
+    android:viewportHeight="20">
+    <path android:fillColor="#FFFFFF" android:pathData="M0,0h28v20h-28z" />
+    <path android:fillColor="#0038B8" android:pathData="M0,2.5h28v2.5h-28z M0,15h28v2.5h-28z" />
+    <polygon points="14,6 16.5,12 11.5,12" stroke="#0038B8" stroke-width="0.8" fill="#FFFFFF" />
+    <polygon points="14,14 16.5,8 11.5,8" stroke="#0038B8" stroke-width="0.8" fill="#FFFFFF" />
+</vector>

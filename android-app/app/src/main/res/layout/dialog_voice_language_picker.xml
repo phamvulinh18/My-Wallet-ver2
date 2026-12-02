@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/card_dark"
+    android:paddingTop="12dp">
+
+    <!-- Top Drag Handle -->
+    <View
+        android:id="@+id/dragHandleVoice"
+        android:layout_width="38dp"
+        android:layout_height="4dp"
+        android:background="#CBD5E1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Header bar: "Đóng" button on left, Title in center -->
+    <RelativeLayout
+        android:id="@+id/layoutVoiceHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:paddingHorizontal="20dp"
+        app:layout_constraintTop_toBottomOf="@+id/dragHandleVoice">
+
+        <TextView
+            android:id="@+id/btnCloseVoice"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/bg_done_btn"
+            android:gravity="center"
+            android:paddingHorizontal="18dp"
+            android:text="Đóng"
+            android:textColor="@color/primary_dark"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvVoiceSheetTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="Ngôn ngữ nói"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <!-- Subtitle description (Exact as screenshot) -->
+    <TextView
+        android:id="@+id/tvVoiceDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="14dp"
+        android:lineSpacingExtra="3dp"
+        android:text="My Wallet sẽ nhận dạng giọng nói theo ngôn ngữ này. Bạn có thể đổi lại bất cứ lúc nào trong Cài đặt > Tùy chọn."
+        android:textColor="@color/text_secondary"
+        android:textSize="12sp"
+        app:layout_constraintTop_toBottomOf="@+id/layoutVoiceHeader" />
+
+    <!-- Scrollable Voice Language List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvVoiceLanguages"
+        android:layout_width="match_parent"
+        android:layout_height="340dp"
+        android:layout_marginTop="14dp"
+        android:clipToPadding="false"
+        android:paddingBottom="24dp"
+        android:paddingHorizontal="12dp"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvVoiceDescription" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

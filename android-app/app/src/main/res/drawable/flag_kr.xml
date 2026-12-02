@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="20dp"
+    android:viewportWidth="28"
+    android:viewportHeight="20">
+    <!-- White background -->
+    <path android:fillColor="#FFFFFF" android:pathData="M0,0h28v20h-28z" />
+    <!-- Taegeuk Red & Blue -->
+    <path android:fillColor="#CD2E3A" android:pathData="M14,10m-5,0a5,5 0 0,1 10,0a2.5,2.5 0 0,1 -5,0a2.5,2.5 0 0,0 -5,0" />
+    <path android:fillColor="#0047A0" android:pathData="M14,10m5,0a5,5 0 0,1 -10,0a2.5,2.5 0 0,1 5,0a2.5,2.5 0 0,0 5,0" />
+    <!-- Trigrams -->
+    <path android:fillColor="#000000" android:pathData="M4,4h2v1h-2z M4,6h2v1h-2z M22,13h2v1h-2z M22,15h2v1h-2z" />
+</vector>

@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="20dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+  <!-- SF Symbol moon.fill -->
+  <path
+      android:fillColor="#FBBF24"
+      android:pathData="M12.1,2.02A10,10 0 0,0 2.02,12.1a10,10 0 1,0 19.96,1.86 0.9,0.9 0 0,0 -1.02,-0.98A8.2,8.2 0 0,1 11.2,3.04a0.9,0.9 0 0,0 -0.98,-1.02z"/>
+</vector>
