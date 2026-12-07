@@ -23,9 +23,23 @@ public class CurrencyEntity {
     @Column(name = "exchange_rate_to_vnd", nullable = false, precision = 18, scale = 4)
     private BigDecimal exchangeRateToVnd = BigDecimal.ONE;
 
+    @Column(name = "is_default", nullable = false, columnDefinition = "TINYINT(1)")
+    private boolean isDefault = false;
+
+    @Column(name = "is_enabled", nullable = false, columnDefinition = "TINYINT(1)")
+    private boolean isEnabled = true;
+
     public Long getId() { return id; }
     public String getCode() { return code; }
+    public void setCode(String code) { this.code = code; }
     public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
     public String getSymbol() { return symbol; }
+    public void setSymbol(String symbol) { this.symbol = symbol; }
     public BigDecimal getExchangeRateToVnd() { return exchangeRateToVnd; }
+    public void setExchangeRateToVnd(BigDecimal exchangeRateToVnd) { this.exchangeRateToVnd = exchangeRateToVnd; }
+    public boolean isDefault() { return isDefault; }
+    public void setDefault(boolean aDefault) { isDefault = aDefault; }
+    public boolean isEnabled() { return isEnabled; }
+    public void setEnabled(boolean enabled) { isEnabled = enabled; }
 }
