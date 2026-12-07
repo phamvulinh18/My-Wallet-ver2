@@ -1,7 +1,6 @@
-server:
-  port: ${SERVER_PORT:8888}
-
 spring:
+  main:
+    web-application-type: none
   application:
     name: my-wallet
 
@@ -26,17 +25,9 @@ spring:
     locations: classpath:db/migration
     baseline-on-migrate: true
 
-  thymeleaf:
-    prefix: classpath:/templates/
-    suffix: .html
-    cache: ${THYMELEAF_CACHE:false}
-
-  servlet:
-    multipart:
-      max-file-size: 8MB
-      max-request-size: 12MB
-
 app:
+  tcp:
+    port: ${TCP_PORT:9090}
   jwt:
     secret: ${JWT_SECRET:MyWalletSuperSecretJwtKeyForHS256Auth2026WithMinimum32CharsLength!}
     expiration-ms: ${JWT_EXPIRATION_MS:86400000}
