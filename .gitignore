@@ -10,8 +10,9 @@ Thumbs.db
 *.iml
 .vscode/
 
-# Java & Maven (Backend)
+# Java & Maven (Backend & Client)
 backend/target/
+desktop-client/target/
 *.class
 *.jar
 !android-app/gradle/wrapper/gradle-wrapper.jar
