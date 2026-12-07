@@ -30,7 +30,12 @@ public class CategoryEntity {
     @Column(name = "is_system", nullable = false, columnDefinition = "TINYINT(1)")
     private boolean isSystem = true;
 
+    @Column(name = "is_enabled", nullable = false, columnDefinition = "TINYINT(1)")
+    private boolean isEnabled = true;
+
     public Long getId() { return id; }
+    public UserEntity getUser() { return user; }
+    public void setUser(UserEntity user) { this.user = user; }
     public String getName() { return name; }
     public void setName(String name) { this.name = name; }
     public String getType() { return type; }
@@ -41,4 +46,6 @@ public class CategoryEntity {
     public void setColorHex(String colorHex) { this.colorHex = colorHex; }
     public boolean isSystem() { return isSystem; }
     public void setSystem(boolean system) { isSystem = system; }
+    public boolean isEnabled() { return isEnabled; }
+    public void setEnabled(boolean enabled) { isEnabled = enabled; }
 }
