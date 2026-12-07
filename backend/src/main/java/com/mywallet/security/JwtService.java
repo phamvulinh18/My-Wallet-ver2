@@ -32,6 +32,7 @@ public class JwtService {
     public String generateAccessToken(Long userId, String username, String role) {
         long now = System.currentTimeMillis();
         return Jwts.builder()
+                .id(java.util.UUID.randomUUID().toString())
                 .subject(String.valueOf(userId))
                 .claim("username", username)
                 .claim("role", role)
